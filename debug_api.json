@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:12:31.727405Z",
+  "generated_at": "2026-12-03T14:32:31.059634Z",
   "resumen": {
     "total_partidos": 72,
     "desde_excel": 72,
@@ -148,10 +148,10 @@
     }
   },
   "clasificacion_de_grupos": {
-    "usando_oficial_api": false,
-    "grupos_recibidos_de_api": 0,
+    "usando_oficial_api": true,
+    "grupos_recibidos_de_api": 12,
     "ranking_terceros_calculado": true,
-    "nota": "FALLBACK: clasificación calculada localmente (solo pts/gd/gf). El endpoint /standings de la API no respondió o falló — revisa el log completo del paso 'Actualizar data.js' en Actions para ver el motivo exacto."
+    "nota": "Clasificación oficial de la API (con fair-play/enfrentamiento directo)."
   },
   "conflictos": [],
   "rellenados_por_api": [],
